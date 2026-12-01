@@ -1,0 +1,14 @@
+# engine artifacts
+__pycache__/
+*.py[cod]
+
+# rendered kits (regenerate with make-examples.sh for the committed example)
+/.rh-kit-*/
+kit/
+/kit-*/
+
+# editors
+.idea/
+.vscode/
+*.swp
+.DS_Store
