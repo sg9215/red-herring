@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile check
+        run: python -m py_compile redherring.py
+      - name: Run test suite
+        run: python -m unittest discover -s tests -v
+      - name: Selfcheck (engine invariants)
+        run: python3 redherring.py selfcheck
+      - name: Prove the example scenario solvable
+        run: python3 redherring.py check examples/cinema-midnight/scenario.json
+      - name: Render the example kit for every roster size
+        run: |
+          for n in 6 7 8; do
+            python3 redherring.py render examples/cinema-midnight/scenario.json \
+              --out /tmp/final-reel-$n --players $n
+          done
+      - name: Verify the committed kit is real engine output
+        run: |
+          bash examples/make-examples.sh
+          git diff --exit-code -- examples/

@@ -1,0 +1,251 @@
+{
+  "schema": "red-herring.scenario/1",
+  "title": "The Final Reel",
+  "setting": "Friday, November the 13th, 1987. The Regent Cinema - Marlowe Bay's last single-screen picture palace - closes forever tonight. The owner signed the demolition contract on Tuesday, the wrecking ball is booked for Monday, and a champagne gala toast at intermission will be the old house's final act. At 10:02 PM, head projectionist Marlene Quill found the owner dead in the projection booth - no wound, no weapon, a half-empty hip flask on the desk beside him.",
+  "victim": {
+    "name": "Aldous Vane",
+    "blurb": "61, owner of the Regent since 1962, collector of debts and grudges in equal measure. He gave tonight's farewell speech with the flask he carried everywhere, and he drank from it on stage."
+  },
+  "player_range": { "min": 6, "max": 8 },
+  "rounds": 3,
+  "characters": [
+    {
+      "id": "marlene",
+      "name": "Marlene Quill",
+      "role": "Head projectionist",
+      "public_bio": "Twenty-two years in the Regent's booth, through three owners and one fire alarm. The reels, the arc lamps, the changeovers - if the Regent has a pulse, Marlene keeps it beating. Tonight she is running the farewell double bill and the gala toast at intermission.",
+      "secret": "She has been splicing frames out of the studio's rare reels for years - a strip here, a single frame there - and selling them to a private collector. The Regent's archive is her personal bank, and Monday's demolition is also an audit she cannot survive.",
+      "goal": "Keep every projector humming tonight, and keep anyone from counting the frames in the archive.",
+      "suspect": true,
+      "optional": false
+    },
+    {
+      "id": "vivian",
+      "name": "Vivian Cross",
+      "role": "Guest chanteuse, closing-night gala",
+      "public_bio": "The velvet-voiced headliner hired to sing the Regent out in style. She arrived a week ago, requested the 1949 double bill by name, and has rehearsed one unknown song in the empty auditorium every night since. She wears green silk gloves on stage and off.",
+      "secret": "She was born Vivienne Delacroix - daughter of Rosa Delacroix, the Regent's first chanteuse, whom Aldous Vane cheated out of a decade of royalties and blacklisted in 1954. Rosa died broke in 1984. Vivian took this gig to stand in the room where he sells the last thing he ever took from her mother. The brown vial she carries belonged to Rosa: heart medicine, prescribed 1983.",
+      "goal": "Sing the farewell set, keep the hour before the show vague, and let no one connect the gloves to the stairs.",
+      "suspect": true,
+      "optional": false
+    },
+    {
+      "id": "rex",
+      "name": "Rex Vane",
+      "role": "The owner's son, site acquisition liaison",
+      "public_bio": "Aldous's only child, in from the city with the demolition papers and, he keeps insisting, a plan to make the family whole. He argued with his father at the farewell speech - loudly, in front of everyone.",
+      "secret": "He has already spent his share of the sale twice over. The bookie owns his flat, his car, and his signature; Monday is the collection deadline. Without his father's signature tonight, Rex's entire ledger collapses.",
+      "goal": "Get the papers signed tonight. Failing that, make very sure everyone remembers he was nowhere near the booth.",
+      "suspect": true,
+      "optional": false
+    },
+    {
+      "id": "delphine",
+      "name": "Delphine Osei",
+      "role": "Town librarian, chair of Save the Regent",
+      "public_bio": "Keeper of the town archive and the Regent's unofficial historian. She has fought the demolition at every hearing for two years, and tonight she carries the committee's final play - a document case she has not let out of her sight all evening.",
+      "secret": "She has found Aldous's signed pledge of 1979, gifting the Regent to the town as a heritage trust if he ever sold. It voids the demolition and ruins the developer. She has sat on it for a week - because in 1968 she was the young clerk who walked away from Aldous and never looked back, and the pledge names her as the trustee he still trusted.",
+      "goal": "Present the pledge at Monday's hearing - without ever explaining why she waited a week.",
+      "suspect": true,
+      "optional": false
+    },
+    {
+      "id": "sonny",
+      "name": "Sonny Marsh",
+      "role": "Snack bar slinger, film student",
+      "public_bio": "Popped corn at the Regent through three summers of film school. Talks about lenses the way other people talk about weather. Has been everywhere tonight with a flashlight and a story about preserving the moment.",
+      "secret": "He has been filming a guerrilla documentary of the Regent's last week - a lipstick camera hidden in the lobby fern, running every night on the same tape. If anyone finds out before he checks tonight's reel, he is finished; if the tape holds what he thinks it holds, he is a witness.",
+      "goal": "Guard the fern. Check the tape. Decide what a documentarian owes the dead.",
+      "suspect": true,
+      "optional": false
+    },
+    {
+      "id": "ida",
+      "name": "Ida Bloom",
+      "role": "Retired usherette, Miss Regent 1952",
+      "public_bio": "Tore tickets at the Regent's doors for forty-one years and still wears the sash on special occasions. She is the living memory of the house: every premiere, every chanteuse, every scandal since Eisenhower. Her memory of the last hour, though, comes and goes like a faulty projector lamp.",
+      "secret": "She recognized the green silk gloves the moment the singer walked in - she just cannot yet make the memory say where from. The doctor calls it the fog; Ida calls it the intermission that never ends. She was lost backstage at the worst possible moment tonight, and saw something she is only now piecing together.",
+      "goal": "Hold on to the memory before the fog takes it - and tell someone in time.",
+      "suspect": true,
+      "optional": false
+    },
+    {
+      "id": "chuck",
+      "name": "Chuck Dimeo",
+      "role": "Contract electrician, closing-night lights",
+      "public_bio": "Has wired Marlowe Bay's fairgrounds, funerals and cinemas for twenty years. He rewired the Regent's marquee for tonight free of charge - last picture and all that - and grumbles through every hour of it.",
+      "secret": "He owes the developer a favor from the fairground job, and agreed to keep one circuit breaker off his inspection list. He assumed it was about skimming the lighting budget; he would rather not learn otherwise.",
+      "goal": "Finish the marquee, collect the cheque, ask no questions.",
+      "suspect": false,
+      "optional": true
+    },
+    {
+      "id": "priya",
+      "name": "Priya Nair",
+      "role": "Stringer, Marlowe Bay Herald",
+      "public_bio": "Covers church fetes and sinkholes for the county paper. She came for a eulogy piece on the dying cinema and stayed because the Regent's archive room is a goldmine of town history nobody has catalogued.",
+      "secret": "She has already photographed the 1979 pledge and wired a teaser to her editor: Regent scandal, filing Monday. If she is wrong, she is finished at thirty-one; if she is right, she is the byline of the year.",
+      "goal": "One verifiable source on the pledge before press time Monday.",
+      "suspect": false,
+      "optional": true
+    }
+  ],
+  "clues": [
+    {
+      "id": "c01",
+      "round": 1,
+      "revealed_by": "host",
+      "to": "all",
+      "statement": "At 10:02 PM, Marlene Quill found Aldous Vane slumped in the projection-booth chair, already cold. There is no wound, no weapon, no forced door - the booth was locked from the inside. On the desk: a half-empty hip flask that reeks of something bitter, and a projector still spinning its last reel.",
+      "clears": [],
+      "points": [],
+      "herring": false
+    },
+    {
+      "id": "c02",
+      "round": 1,
+      "revealed_by": "rex",
+      "to": "all",
+      "statement": "Rex Vane stands and tells the room himself: at 9 PM, mid-speech, he shouted 'You'll sign tonight, old man, or I swear I'll -' and two hundred people heard the sentence stop. He wants the room to know the row was about money, not blood. It does not sound better out loud.",
+      "clears": [],
+      "points": ["rex"],
+      "herring": true
+    },
+    {
+      "id": "c03",
+      "round": 1,
+      "revealed_by": "delphine",
+      "to": "all",
+      "statement": "Delphine Osei addresses the house: the Save the Regent committee will present a signed pledge at Monday's hearing - Aldous's own pledge, from 1979, gifting the cinema to the town if he ever sold. She also lets slip that Aldous received a registered letter on Tuesday, went white as a title card, and cancelled his usual Sunday visit for the first time in eleven years.",
+      "clears": [],
+      "points": [],
+      "herring": false
+    },
+    {
+      "id": "c04",
+      "round": 1,
+      "revealed_by": "ida",
+      "to": "all",
+      "statement": "Ida Bloom, watching the gala from the front row, keeps staring at the singer's green silk gloves. 'The last pair I saw was opening night, 1952,' she tells no one in particular. 'Chanteuse wore them for the newsreel cameras. Funny thing to remember, and nothing else.'",
+      "clears": [],
+      "points": [],
+      "herring": false
+    },
+    {
+      "id": "c05",
+      "round": 2,
+      "revealed_by": "marlene",
+      "to": "all",
+      "statement": "Marlene, returning to the booth with the intermission reel, reports what she found beside the body: a film splicing blade - her blade, initials and all, fresh paste on the handle. 'I did not put it there,' she tells the room, and she does not elaborate on why her blade was at a murder scene at all.",
+      "clears": [],
+      "points": ["marlene"],
+      "herring": true
+    },
+    {
+      "id": "c06",
+      "round": 2,
+      "revealed_by": "ida",
+      "to": "all",
+      "statement": "Ida's memory clears, just for a moment, and she stands. 'The moment the lights flickered, I was lost in the backstage corridor. A figure came down the fire stairs from the booth, quick as a credit roll. Green silk gloves. We looked at each other, and the corridor went dark again.' The whole room turns to the only woman wearing green silk gloves.",
+      "clears": [],
+      "points": ["vivian"],
+      "herring": false
+    },
+    {
+      "id": "c07",
+      "round": 2,
+      "revealed_by": "ida",
+      "to": "all",
+      "statement": "'And I'll tell you what else I saw from my seat,' Ida continues, steadier now. 'Marlene stood in the stage-left wings the whole final reel - from quarter to ten, when the changeover starts, until the screaming began - in full view of the band, the stagehands, and me. Whatever happened in that booth, Marlene's hands were in the open the entire time.'",
+      "clears": ["marlene"],
+      "points": [],
+      "herring": false
+    },
+    {
+      "id": "c08",
+      "round": 2,
+      "revealed_by": "ida",
+      "to": "all",
+      "statement": "Ida turns to the stage last. 'And the young lady's closing number - I finally placed it, and it has been keeping me up. That serenade is no standard. It is an original. Rosa Delacroix used to close with it in '49, before her name came off the posters. Where, exactly, did the new girl learn an unrecorded song from thirty-eight years ago?'",
+      "clears": [],
+      "points": ["vivian"],
+      "herring": false
+    },
+    {
+      "id": "c09",
+      "round": 2,
+      "revealed_by": "chuck",
+      "to": ["ida", "marlene"],
+      "statement": "Chuck Dimeo pulls the two old ushers aside, quietly. 'Stairwell fuse was pulled tonight. I found the box at ten to ten - that panel's lock has been broken for years and everyone knows it. Stairwell ran dark as a tomb until I put the fuse back at 9:52. That's your flicker.' He does not say who darkens a stairwell on the Regent's last night. Somebody wanted that staircase invisible.",
+      "clears": [],
+      "points": [],
+      "herring": false
+    },
+    {
+      "id": "c10",
+      "round": 3,
+      "revealed_by": "sonny",
+      "to": "all",
+      "statement": "Sonny Marsh, grey as the screen, carries a video deck to the middle of the floor. His hidden lobby camera - 'for the documentary, I'm sorry' - has been recording all night. At 9:48 on the timecode: a figure in green silk gloves, carrying a small brown vial, slips up the darkened booth stairwell. The figure is on camera for nine seconds. And in the background, front and centre, frame after frame: Sonny himself, filming the marquee through the doors.",
+      "clears": ["sonny"],
+      "points": ["vivian"],
+      "herring": false
+    },
+    {
+      "id": "c11",
+      "round": 3,
+      "revealed_by": "marlene",
+      "to": "all",
+      "statement": "Marlene has one more thing to say, and she says it looking straight at Rex. 'Quarter past nine, the old ticket-booth door jammed with him inside it - I heard the thumping during the speech and thought it was the band. I pried him out at five past ten. He was locked in that coffin of a booth with a dead phone line for fifty minutes. Check the paint on his cuffs if you like.'",
+      "clears": ["rex"],
+      "points": [],
+      "herring": false
+    },
+    {
+      "id": "c12",
+      "round": 3,
+      "revealed_by": "ida",
+      "to": "all",
+      "statement": "'Delphine I can vouch for, since nobody else will,' says Ida. 'Half nine until the flicker we were shoulder-deep in the archive room, hauling the 1952 banner off the top shelf. My, she talked - pledges, hearings, the price of everything. She never left that room until the lights came back. I'd have noticed; she was standing on my foot.'",
+      "clears": ["delphine"],
+      "points": [],
+      "herring": false
+    },
+    {
+      "id": "c13",
+      "round": 3,
+      "revealed_by": "delphine",
+      "to": "all",
+      "statement": "Delphine sets the document case down and looks almost fond. 'And Ida never left my side either, whatever the fog says. She went looking for the little girls' room after the flicker, and came back white as the screen at ten past, shouting about the stairs. If Ida is our killer, she has developed the acting career of the century.'",
+      "clears": ["ida"],
+      "points": [],
+      "herring": false
+    },
+    {
+      "id": "c14",
+      "round": 3,
+      "revealed_by": "rex",
+      "to": "all",
+      "statement": "Rex, holding his father's coat like a life raft, produces a fact instead of grief. 'Digitalis. The doctor had him on it for his heart for years - one extra dose could stop it like a projector. He sipped from that flask all night, every night; it never left his side.' He looks around the room. 'Somebody dosed the flask. Somebody who knew his heart was a fuse.'",
+      "clears": [],
+      "points": [],
+      "herring": false
+    },
+    {
+      "id": "c15",
+      "round": 3,
+      "revealed_by": "priya",
+      "to": "all",
+      "statement": "Priya Nair reads from her notebook, and her voice is not quite steady. 'Rosa Delacroix. The Regent's first chanteuse. Cheated out of eleven years of royalties in 1954 and blacklisted - the Herald archive has the cuttings. She died in the county hospice in 1984, aged fifty-three. One surviving child, a daughter. The hospice register lists her as Vivienne Delacroix. It does not say what stage name she took later.'",
+      "clears": [],
+      "points": ["vivian"],
+      "herring": false
+    }
+  ],
+  "solution": {
+    "culprit": "vivian",
+    "means": "A lethal pour of digitalis into Aldous Vane's hip flask, decanted from a small brown vial - her mother's old heart medicine, label intact: R. Delacroix, 1983.",
+    "motive": "Aldous Vane cheated and blacklisted Rosa Delacroix; her daughter took the closing-night gig to stand in the room where he sold the last thing he ever took from her mother.",
+    "reveal": "Host, read aloud: 'At 9:40, Vivian Cross pulled the stairwell fuse, and the way to the booth went dark. At 9:48 she went up it - green gloves, her mother's brown vial - and poured Rosa Delacroix's old heart medicine into Aldous Vane's flask. He drank the toast to her set at 9:52, as he always did, and his heart stopped by 9:58, alone, in the one room that was ever really his. She was on stage, singing in her mother's key, when he fell: the perfect alibi. Now the proof: everyone else has witnesses - Marlene in the wings, Rex in the ticket booth, Delphine under the banner, Ida on Delphine's foot, Sonny on his own tape. One name in this cast is accused four times over and cleared never once. The gloves were never a costume; they were a signature.'"
+  }
+}
