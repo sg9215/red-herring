@@ -1,0 +1,29 @@
+The Final Reel: PROVEN SOLVABLE
+rosters checked: 4 (6-8 players)
+sleuth difficulty: ★★★☆☆ (3 of 5)
+roster (6 players): delphine, ida, marlene, rex, sonny, vivian
+  round 1: c01, c02, c03, c04
+  round 2: c05, c06, c07, c08
+  round 3: c10, c11, c12, c13, c14
+roster (7 players): chuck, delphine, ida, marlene, rex, sonny, vivian
+  round 1: c01, c02, c03, c04
+  round 2: c05, c06, c07, c08, c09
+  round 3: c10, c11, c12, c13, c14
+roster (7 players): delphine, ida, marlene, priya, rex, sonny, vivian
+  round 1: c01, c02, c03, c04
+  round 2: c05, c06, c07, c08
+  round 3: c10, c11, c12, c13, c14, c15
+roster (8 players): chuck, delphine, ida, marlene, priya, rex, sonny, vivian
+  round 1: c01, c02, c03, c04
+  round 2: c05, c06, c07, c08, c09
+  round 3: c10, c11, c12, c13, c14, c15
+proof (fullest roster):
+  - `marlene` exonerated by c07
+  - `rex` exonerated by c11
+  - `delphine` exonerated by c12
+  - `sonny` exonerated by c10
+  - `ida` exonerated by c13
+  - `vivian` accused by c06, c08, c10, c15, exonerated by nothing
+  - red herring `c02` points at rex
+  - red herring `c05` points at marlene
+print the kit. host the night. confound them all.
